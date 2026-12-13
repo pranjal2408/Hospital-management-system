@@ -1,0 +1,342 @@
+﻿
+.dash-header {
+  position: relative;
+  overflow: hidden;
+  padding: 130px 0 50px;
+}
+
+.dash-header .container {
+  position: relative;
+  z-index: 2;
+}
+
+.dash-welcome {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dash-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.dash-welcome h1 {
+  font-size: 1.8rem;
+  color: #fff;
+  font-weight: 700;
+}
+
+.dash-welcome p {
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 5px;
+}
+
+.dash-container {
+  padding-top: 30px;
+  padding-bottom: 60px;
+}
+
+.dash-profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  margin-bottom: 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.dash-profile img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.dash-profile-info h2 {
+  font-size: 1.2rem;
+  color: var(--text);
+  margin-bottom: 5px;
+}
+
+.dash-profile-info p {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.dash-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.dash-tags span {
+  background: var(--bg);
+  color: var(--text-secondary);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+
+.dash-stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.dash-stat {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+
+.dash-stat.blue {
+  border-top-color: #2196f3;
+}
+
+.dash-stat.green {
+  border-top-color: #4caf50;
+}
+
+.dash-stat.purple {
+  border-top-color: #9c27b0;
+}
+
+.dash-stat.orange {
+  border-top-color: #ff9800;
+}
+
+.dash-stat span {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.dash-stat p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.dash-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+}
+
+.dash-section h3 {
+  font-size: 1.1rem;
+  color: var(--text);
+  margin-bottom: 18px;
+}
+
+.dash-section > p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.dash-next-apt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px;
+  background: var(--bg);
+  border-radius: var(--radius-sm);
+}
+
+.dash-next-apt strong {
+  color: var(--text);
+}
+
+.dash-next-apt p {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+.dash-next-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: right;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.dash-apt-list,
+.dash-records,
+.dash-rx-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dash-apt-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--primary);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.dash-apt-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.dash-apt-info h4,
+.dash-record h4,
+.dash-rx-card h4 {
+  color: var(--text);
+  font-size: 0.95rem;
+  margin-bottom: 7px;
+}
+
+.dash-apt-info p,
+.dash-record p,
+.dash-rx-card p {
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
+.dash-apt-date {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.dash-apt-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(139, 92, 246, 0.1);
+  color: var(--primary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dash-apt-status.completed {
+  background: rgba(76, 175, 80, 0.12);
+  color: #4caf50;
+}
+
+.dash-record {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.dash-record > span {
+  color: var(--primary);
+  font-size: 0.82rem;
+  text-align: right;
+}
+
+.dash-rx-card {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.dash-rx-card > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 900px) {
+  .dash-stats-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .dash-header {
+    padding: 110px 0 40px;
+  }
+
+  .dash-welcome h1 {
+    font-size: 1.35rem;
+  }
+
+  .dash-profile {
+    align-items: flex-start;
+    padding: 18px;
+  }
+
+  .dash-profile img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .dash-stats-row {
+    gap: 10px;
+  }
+
+  .dash-stat {
+    padding: 16px;
+  }
+
+  .dash-stat span {
+    font-size: 1.5rem;
+  }
+
+  .dash-stat p {
+    font-size: 0.78rem;
+  }
+
+  .dash-section {
+    padding: 18px;
+  }
+
+  .dash-next-apt,
+  .dash-apt-item,
+  .dash-record {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dash-next-details {
+    text-align: left;
+  }
+
+  .dash-record > span {
+    text-align: left;
+  }
+
+  .dash-rx-card > div {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
