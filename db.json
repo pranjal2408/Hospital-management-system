@@ -1,0 +1,472 @@
+{
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Sarah Johnson",
+      "specialization": "Cardiologist",
+      "experience": "12 years",
+      "availability": "Available",
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop&crop=face",
+      "schedule": "Mon - Fri, 9:00 AM - 5:00 PM",
+      "email": "sarah.johnson@medicare.com",
+      "phone": "+1 (555) 101-2001",
+      "location": "New York, USA",
+      "education": "MD Cardiology, Johns Hopkins University",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "consultationFee": 150,
+      "bio": "Dr. Sarah Johnson specializes in preventive cardiology, echocardiography, and hypertension management with over 12 years of clinical experience."
+    },
+    {
+      "id": 2,
+      "name": "Dr. Michael Chen",
+      "specialization": "Neurologist",
+      "experience": "15 years",
+      "availability": "Available",
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face",
+      "schedule": "Mon - Wed, 10:00 AM - 6:00 PM",
+      "email": "michael.chen@medicare.com",
+      "phone": "+1 (555) 101-2002",
+      "location": "San Francisco, USA",
+      "education": "MD Neurology, Stanford University",
+      "languages": [
+        "English",
+        "Mandarin"
+      ],
+      "consultationFee": 180,
+      "bio": "Dr. Michael Chen treats migraine disorders, stroke recovery, and complex neurological conditions using evidence-based diagnostics."
+    },
+    {
+      "id": 3,
+      "name": "Dr. Emily Rodriguez",
+      "specialization": "Pediatrician",
+      "experience": "8 years",
+      "availability": "Available",
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1594824476967-48c8b964ac31?w=400&h=400&fit=crop&crop=face",
+      "schedule": "Mon - Sat, 8:00 AM - 4:00 PM",
+      "email": "emily.rodriguez@medicare.com",
+      "phone": "+1 (555) 101-2003",
+      "location": "Chicago, USA",
+      "education": "MD Pediatrics, Northwestern University",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "consultationFee": 120,
+      "bio": "Dr. Emily Rodriguez provides compassionate pediatric wellness checks, immunization guidance, and adolescent healthcare."
+    },
+    {
+      "id": 4,
+      "name": "Dr. James Wilson",
+      "specialization": "Orthopedic Surgeon",
+      "experience": "20 years",
+      "availability": "On Leave",
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=400&fit=crop&crop=face",
+      "schedule": "Tue - Thu, 11:00 AM - 7:00 PM",
+      "email": "james.wilson@medicare.com",
+      "phone": "+1 (555) 101-2004",
+      "location": "Houston, USA",
+      "education": "MD Orthopedic Surgery, Harvard Medical School",
+      "languages": [
+        "English"
+      ],
+      "consultationFee": 200,
+      "bio": "Dr. James Wilson is a senior orthopedic specialist focusing on sports injuries, joint reconstruction, and minimally invasive surgery."
+    },
+    {
+      "id": 5,
+      "name": "Dr. Priya Patel",
+      "specialization": "Dermatologist",
+      "experience": "10 years",
+      "availability": "Available",
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=400&h=400&fit=crop&crop=face",
+      "schedule": "Mon - Fri, 9:00 AM - 3:00 PM",
+      "email": "priya.patel@medicare.com",
+      "phone": "+1 (555) 101-2005",
+      "location": "Mumbai, India",
+      "education": "MD Dermatology, King Edward Memorial Hospital",
+      "languages": [
+        "English",
+        "Hindi",
+        "Gujarati"
+      ],
+      "consultationFee": 130,
+      "bio": "Dr. Priya Patel offers clinical dermatology, allergy testing, and evidence-led skin therapy for chronic and acute skin conditions."
+    },
+    {
+      "id": 6,
+      "name": "Dr. Robert Kim",
+      "specialization": "General Surgeon",
+      "experience": "18 years",
+      "availability": "Available",
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&h=400&fit=crop&crop=face",
+      "schedule": "Mon - Fri, 8:00 AM - 2:00 PM",
+      "email": "robert.kim@medicare.com",
+      "phone": "+1 (555) 101-2006",
+      "location": "Seoul, South Korea",
+      "education": "MD General Surgery, Seoul National University",
+      "languages": [
+        "English",
+        "Korean"
+      ],
+      "consultationFee": 170,
+      "bio": "Dr. Robert Kim specializes in laparoscopic surgical procedures and post-operative patient recovery care."
+    },
+    {
+      "id": 7,
+      "name": "Dr. Lisa Thompson",
+      "specialization": "Gynecologist",
+      "experience": "14 years",
+      "availability": "Available",
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=400&h=400&fit=crop&crop=face",
+      "schedule": "Mon - Thu, 10:00 AM - 5:00 PM",
+      "email": "lisa.thompson@medicare.com",
+      "phone": "+1 (555) 101-2007",
+      "location": "London, UK",
+      "education": "MBBS, Imperial College London",
+      "languages": [
+        "English",
+        "French"
+      ],
+      "consultationFee": 160,
+      "bio": "Dr. Lisa Thompson provides comprehensive women's health services, preventive screenings, and prenatal consultations."
+    },
+    {
+      "id": 8,
+      "name": "Dr. Ahmed Hassan",
+      "specialization": "ENT Specialist",
+      "experience": "11 years",
+      "availability": "Available",
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1638202993928-7267aad84c31?w=400&h=400&fit=crop&crop=face",
+      "schedule": "Mon - Fri, 9:00 AM - 4:00 PM",
+      "email": "ahmed.hassan@medicare.com",
+      "phone": "+1 (555) 101-2008",
+      "location": "Dubai, UAE",
+      "education": "MD Otolaryngology, Cairo University",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "consultationFee": 140,
+      "bio": "Dr. Ahmed Hassan treats ear, nose, throat, and sinus conditions with modern endoscopic diagnostics."
+    },
+    {
+      "id": 9,
+      "name": "Dr. Maria Garcia",
+      "specialization": "Ophthalmologist",
+      "experience": "16 years",
+      "availability": "Available",
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&h=400&fit=crop&crop=face",
+      "schedule": "Tue - Sat, 9:00 AM - 4:00 PM",
+      "email": "maria.garcia@medicare.com",
+      "phone": "+1 (555) 101-2009",
+      "location": "Madrid, Spain",
+      "education": "MD Ophthalmology, Complutense University of Madrid",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "consultationFee": 150,
+      "bio": "Dr. Maria Garcia provides comprehensive eye exams, retinal care, and vision correction consultations."
+    }
+  ],
+  "patient": {
+    "id": "PAT-2024-1089",
+    "name": "Rajesh Kumar",
+    "age": 34,
+    "gender": "Male",
+    "bloodGroup": "B+",
+    "phone": "+1 (555) 234-5678",
+    "email": "rajesh.kumar@email.com",
+    "address": "456 Oak Street, Medical City",
+    "healthScore": 87,
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+    "isDemoProfile": true
+  },
+  "vitals": [
+    {
+      "id": 1,
+      "label": "Blood Pressure",
+      "value": "120/80",
+      "unit": "mmHg",
+      "status": "Normal",
+      "color": "#e74c3c"
+    },
+    {
+      "id": 2,
+      "label": "Heart Rate",
+      "value": "72",
+      "unit": "bpm",
+      "status": "Normal",
+      "color": "#e91e63"
+    },
+    {
+      "id": 3,
+      "label": "Temperature",
+      "value": "98.6",
+      "unit": "°F",
+      "status": "Normal",
+      "color": "#ff9800"
+    },
+    {
+      "id": 4,
+      "label": "Blood Sugar",
+      "value": "95",
+      "unit": "mg/dL",
+      "status": "Normal",
+      "color": "#9c27b0"
+    },
+    {
+      "id": 5,
+      "label": "SpO2",
+      "value": "98",
+      "unit": "%",
+      "status": "Normal",
+      "color": "#2196f3"
+    },
+    {
+      "id": 6,
+      "label": "Weight",
+      "value": "72",
+      "unit": "kg",
+      "status": "Healthy",
+      "color": "#4caf50"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patientName": "Rajesh Kumar",
+      "age": 34,
+      "gender": "Male",
+      "phone": "+1 (555) 234-5678",
+      "email": "rajesh.kumar@email.com",
+      "doctor": "Dr. Sarah Johnson",
+      "specialization": "Cardiologist",
+      "date": "2027-01-25",
+      "time": "10:00 AM",
+      "reason": "Routine cardiac follow-up",
+      "status": "Completed",
+      "createdAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "patientName": "Rajesh Kumar",
+      "age": 34,
+      "gender": "Male",
+      "phone": "+1 (555) 234-5678",
+      "email": "rajesh.kumar@email.com",
+      "doctor": "Dr. Michael Chen",
+      "specialization": "Neurologist",
+      "date": "2026-07-15",
+      "time": "11:00 AM",
+      "reason": "Annual headache screening",
+      "status": "Completed",
+      "createdAt": "2026-07-01T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "patientName": "Rajesh Kumar",
+      "age": 34,
+      "gender": "Male",
+      "phone": "+1 (555) 234-5678",
+      "email": "rajesh.kumar@email.com",
+      "doctor": "Dr. Priya Patel",
+      "specialization": "Dermatologist",
+      "date": "2026-06-20",
+      "time": "03:00 PM",
+      "reason": "Seasonal skin allergy check",
+      "status": "Completed",
+      "createdAt": "2026-06-10T08:15:00.000Z"
+    }
+  ],
+  "medicalRecords": [
+    {
+      "id": 1,
+      "title": "Annual Health Checkup",
+      "date": "2026-07-15",
+      "type": "Checkup",
+      "result": "Normal",
+      "doctor": "Dr. Sarah Johnson",
+      "notes": "All routine physical vitals and general wellness indicators within expected demo ranges."
+    },
+    {
+      "id": 2,
+      "title": "Blood Test - CBC",
+      "date": "2026-07-15",
+      "type": "Lab Report",
+      "result": "All values within range",
+      "doctor": "Dr. Michael Chen",
+      "notes": "Hemoglobin, WBC, and platelet counts normal."
+    },
+    {
+      "id": 3,
+      "title": "ECG Report",
+      "date": "2026-07-15",
+      "type": "Diagnostic",
+      "result": "Normal sinus rhythm",
+      "doctor": "Dr. Sarah Johnson",
+      "notes": "Resting 12-lead ECG shows normal sinus rhythm at 72 bpm."
+    },
+    {
+      "id": 4,
+      "title": "Chest X-Ray",
+      "date": "2026-06-20",
+      "type": "Imaging",
+      "result": "No abnormalities",
+      "doctor": "Dr. Robert Kim",
+      "notes": "Clear lung fields and normal cardiac silhouette."
+    },
+    {
+      "id": 5,
+      "title": "Lipid Profile",
+      "date": "2026-06-10",
+      "type": "Lab Report",
+      "result": "Cholesterol slightly elevated",
+      "doctor": "Dr. Sarah Johnson",
+      "notes": "Advised balanced diet and regular brisk walking."
+    },
+    {
+      "id": 6,
+      "title": "Eye Examination",
+      "date": "2026-05-22",
+      "type": "Checkup",
+      "result": "Vision 20/20 - Perfect",
+      "doctor": "Dr. Maria Garcia",
+      "notes": "Routine visual acuity and intraocular pressure check normal."
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": 1,
+      "medicine": "Amlodipine 5mg",
+      "dosage": "Once daily",
+      "duration": "30 days",
+      "prescribedBy": "Dr. Sarah Johnson",
+      "time": "Morning",
+      "status": "Active",
+      "progress": 65,
+      "refillRequested": true
+    },
+    {
+      "id": 2,
+      "medicine": "Vitamin D3 1000IU",
+      "dosage": "Once daily",
+      "duration": "60 days",
+      "prescribedBy": "Dr. Sarah Johnson",
+      "time": "After meal",
+      "status": "Active",
+      "progress": 40,
+      "refillRequested": true
+    },
+    {
+      "id": 3,
+      "medicine": "Metformin 500mg",
+      "dosage": "Twice daily",
+      "duration": "30 days",
+      "prescribedBy": "Dr. Michael Chen",
+      "time": "With meals",
+      "status": "Completed",
+      "progress": 100,
+      "refillRequested": false
+    },
+    {
+      "id": 4,
+      "medicine": "Cetirizine 10mg",
+      "dosage": "Once daily",
+      "duration": "15 days",
+      "prescribedBy": "Dr. Priya Patel",
+      "time": "Night",
+      "status": "Completed",
+      "progress": 100,
+      "refillRequested": false
+    }
+  ],
+  "reminders": [
+    {
+      "id": 1,
+      "text": "Take Amlodipine after breakfast",
+      "time": "8:00 AM",
+      "done": true
+    },
+    {
+      "id": 2,
+      "text": "Blood sugar check - Fasting",
+      "time": "7:00 AM",
+      "done": true
+    },
+    {
+      "id": 3,
+      "text": "Evening walk - 30 minutes",
+      "time": "6:00 PM",
+      "done": true
+    },
+    {
+      "id": 4,
+      "text": "Take Metformin with dinner",
+      "time": "8:00 PM",
+      "done": true
+    },
+    {
+      "text": "Take Amlodipine 5mg (Morning)",
+      "time": "Morning",
+      "done": false,
+      "id": 5
+    },
+    {
+      "text": "Take Vitamin D3 1000IU (After meal)",
+      "time": "After meal",
+      "done": false,
+      "id": 6
+    }
+  ],
+  "activity": [
+    {
+      "id": 1,
+      "day": "Mon",
+      "steps": 6500
+    },
+    {
+      "id": 2,
+      "day": "Tue",
+      "steps": 8200
+    },
+    {
+      "id": 3,
+      "day": "Wed",
+      "steps": 5400
+    },
+    {
+      "id": 4,
+      "day": "Thu",
+      "steps": 9100
+    },
+    {
+      "id": 5,
+      "day": "Fri",
+      "steps": 7300
+    },
+    {
+      "id": 6,
+      "day": "Sat",
+      "steps": 4500
+    },
+    {
+      "id": 7,
+      "day": "Sun",
+      "steps": 3800
+    }
+  ],
+  "contactMessages": []
+}
